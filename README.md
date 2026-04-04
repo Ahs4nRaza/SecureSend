@@ -37,6 +37,9 @@ The application uses public-key agreement to derive a shared secret, encrypts pa
 - Editing, resizing, or recompressing a stego image may destroy the hidden payload
 - Large payloads require sufficiently large cover images
 - Encrypted packages still expose some metadata, including the original filename and MIME type
+- Sender authentication is not provided (no digital signatures); ephemeral sender keys are used per package
+- HKDF currently uses no salt currently 
+- Package metadata (original filename and MIME type) is not authenticated by AEAD
 
 ## Run From Source
 
